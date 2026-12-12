@@ -11818,3 +11818,11 @@ pre .code {
     padding: 150px 0 40px;
   }
 }
+
+/* Vidéo de présentation (TP13) sur la page d'accueil */
+.video-presentation {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
