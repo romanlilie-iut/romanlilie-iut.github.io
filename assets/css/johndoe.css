@@ -11729,39 +11729,13 @@ pre .code {
   margin-bottom: 0;
 }
 
-/* Portfolio : coins arrondis + ombre légère */
-.portfolio-item {
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-}
-
 /* Loisirs : cartes de même largeur et images moins hautes */
 .blog-card {
   width: 100%;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 .blog-card .img-holder {
   height: 230px;
 }
-.blog-card .content-holder {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;    /* texte centré verticalement */
-}
-
-/* Cartes Compétences : coins arrondis + ombre légère */
-.card {
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
-}
-
-/* Filtres du portfolio : boutons arrondis */
-.portfolio .filters a {
-  border-radius: 20px;
-}
-
 /* Titre du header en blanc pur, plus lisible sur la photo */
 .header .header-content .header-title {
   color: #fff;
@@ -11785,8 +11759,6 @@ pre .code {
 .flag {
   width: 22px;
   height: 15px;
-  object-fit: cover;
-  border-radius: 2px;
   vertical-align: -2px;
   margin-right: 4px;
 }
@@ -11823,6 +11795,4 @@ pre .code {
 .video-presentation {
   width: 100%;
   max-width: 900px;
-  border-radius: 10px;
-  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
 }
